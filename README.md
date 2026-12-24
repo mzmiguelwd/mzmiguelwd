@@ -8,9 +8,7 @@ conversation with the client to the server it runs on.
 
 **[Naticake](https://github.com/mzmiguelwd/naticake-workspace)** · Order
 management for a real cookie business: counter sales, a live kitchen screen and
-a WhatsApp ordering bot. I was a developer and the product owner in a team of
-six. I gathered the requirements with the owner and validated every sprint with
-her.
+sales metrics. We also built a WhatsApp ordering bot, which is not in use yet.
 
 **[Underwater object detection](https://github.com/mzmiguelwd/univalle-underwater-object-detection-research)** ·
 Individual research project. I reviewed 39 studies and compared YOLOv8, YOLO26
